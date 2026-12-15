@@ -9,7 +9,7 @@
 ## 源码与环境
 
 - 工作目录：`D:\02-项目\codex项目组\个人博客`。
-- 个人仓库：<https://github.com/yushen13/Firefly>，默认分支 `master`。
+- 个人仓库：<https://github.com/aoerla7/Firefly>，默认分支 `master`。
 - 上游：<https://github.com/CuteLeaf/Firefly>。
 - 初始上游提交：`cd920b035b475fe9a6cd3a88afb42cf9440bb8a9`。
 - Firefly 6.16.8，Astro 7.3.2；Node 24.22.1，packageManager 保留 pnpm 11.22.0，首次安装实际执行器为 pnpm 11.25.0，锁文件未更改。
@@ -33,7 +33,7 @@
 日志和截图在忽略目录 `.artifacts`，其中 `live-qa.json` 为线上检查结果，`live-1440.png`、`live-390.png` 为截图。2026-11-01 随笔导入与后续调整后，Cloudflare 构建成功；正式文章索引返回 11 篇，发布日期从新到旧排序。11 个文章详情页均返回 HTTP 200，原始正文日期行均已移除；首页“随笔”分类、分类筛选、音乐入口及外观设置按钮均已在线确认。2026-11-03 音乐同步后，Cloudflare 再次构建成功；首页音乐配置含 5 首歌曲，音频、封面、歌词共 15 个线上资源均返回 HTTP 200。
 
 Cloudflare 官方设备登录、GitHub App 授权均已由用户完成，8000011 问题已解决。
-已创建关联 `yushen13/Firefly` 的 Pages 项目 `banxingdeyu-blog`，站点 <https://banxingdeyu-blog.pages.dev> 已正式上线。
+已创建关联 `aoerla7/Firefly` 的 Pages 项目 `banxingdeyu-blog`，站点 <https://banxingdeyu-blog.pages.dev> 已正式上线。
 本次 5 首音乐与歌词同步提交：`48b58fd711886aaed2917585a7f44be7a7a7be83`。
 最新生产部署 ID：`22ca7dc4-1983-4814-823f-fb502d65b7bf`，Cloudflare 返回 production / build / deploy / success。此前随笔归类和正文日期清理提交为 `989f67a3828ee78ca898669ba37f377ceff108e5`；文章导入提交为 `458d49b4126ff5f4fec89c917cee276c8a8834cd`；初次部署提交 `a6cba13a57081ebf3fe59a9e81d15431e6f5bfd5` 的部署 ID 为 `80289e66-ec08-4222-88ce-99e3affbbfa5`。
 

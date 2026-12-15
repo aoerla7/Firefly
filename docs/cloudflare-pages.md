@@ -1,6 +1,6 @@
 # Cloudflare Pages 部署
 
-个人仓库：<https://github.com/yushen13/Firefly>
+个人仓库：<https://github.com/aoerla7/Firefly>
 上游主题：<https://github.com/CuteLeaf/Firefly>
 
 Pages 项目：`banxingdeyu-blog`，站点地址：<https://banxingdeyu-blog.pages.dev>。
@@ -11,7 +11,7 @@ Pages 项目：`banxingdeyu-blog`，站点地址：<https://banxingdeyu-blog.pag
 
 ## 首次部署配置
 
-在 Cloudflare 的 Workers & Pages 中选择创建应用 → Pages → 导入现有 Git 仓库，授权 GitHub 后选择 `yushen13/Firefly`。
+在 Cloudflare 的 Workers & Pages 中选择创建应用 → Pages → 导入现有 Git 仓库，授权 GitHub 后选择 `aoerla7/Firefly`。
 
 | 配置 | 值 |
 | --- | --- |

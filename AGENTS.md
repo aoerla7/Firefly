@@ -35,7 +35,7 @@ Do not commit secrets, tokens, or service keys in config files. Keep deployment-
 
 ## Personal Blog Setup
 
-This checkout is an independent personal blog for 半醒的鱼, based on CuteLeaf/Firefly. The personal GitHub repository is `yushen13/Firefly`; the deployment target is Cloudflare Pages with Git integration and static output in `dist`. Read `docs/handoff.md` before continuing work, and use `docs/cloudflare-pages.md` for platform settings.
+This checkout is an independent personal blog for 半醒的鱼, based on CuteLeaf/Firefly. The personal GitHub repository is `aoerla7/Firefly`; the deployment target is Cloudflare Pages with Git integration and static output in `dist`. Read `docs/handoff.md` before continuing work, and use `docs/cloudflare-pages.md` for platform settings.
 
 The user deferred the final site information, navigation/category design, about text, and real articles. Keep pending content empty or clearly labeled. Upstream examples belong under `examples/upstream`, outside active content collections; never publish them as the user's own articles, projects, or experiences. Preserve the upstream license and attribution.
 
